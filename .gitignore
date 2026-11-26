@@ -1,0 +1,7 @@
+# Configurazioni locali dell'editor
+.vscode/
+
+# File temporanei
+*.log
+.DS_Store
+Thumbs.db

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="it">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>MoneyFlow</title>
+        <link rel="stylesheet" href="style.css">
+        <script src="script.js" defer></script>
+        <!--
+            l'attributo defer permette di scaricare il file JS simultaneamente all'HTML.
+            Il file JS viene eseguito SOLO al termine del caricamento di tutto il file HTML.
+            (se questo parametro é mancante, il file JS viene scaricato ed eseguito immediatamente.)
+        -->
+    </head>
+    <body>
+        <div id="container">
+            <div id="saldo-box">
+                <h2>Saldo corrente:</h2>
+                <h1 id="saldo"></h1>
+            </div>
+            <div id="transazioni-box">
+                <div id="testo">
+                    Le tue ultime transazioni:
+                </div>
+                <div id="transazioni">
+                    <!--
+                    <div class="transazione">
+                        <img src="img/test.jpg" alt="">
+                        <div class="informazioni">
+                            <div class="esercente">
+                                Pizza
+                            </div>
+                            <div class="foo-info">
+                                <div class="categoria">
+                                    Cibo
+                                </div>
+                                -
+                                <div class="data">
+                                    26 ottobre 2026
+                                </div>
+                            </div>
+                        </div>
+                        <div class="costo">
+                            - 12,50 €
+                        </div>
+                    </div>
+                    -->
+                </div>
+            </div>
+        </div>
+    </body>
+</html>

@@ -1,0 +1,56 @@
+[
+    {
+        "id": 1,
+        "logo": "img/placeholder.png",
+        "esercente": "Pizza",
+        "categoria": "Cibo",
+        "data": "2026-10-26",
+        "importo": 12.50,
+        "tipo": "negativo"
+    },
+    {
+        "id": 2,
+        "logo": "img/placeholder.png",
+        "esercente": "Biglietto TUA",
+        "categoria": "Trasporti",
+        "data": "2026-10-25",
+        "importo": 1.50,
+        "tipo": "negativo"
+    },
+    {
+        "id": 3,
+        "logo": "img/placeholder.png",
+        "esercente": "Stipendio",
+        "categoria": "Entrate",
+        "data": "2026-10-24",
+        "importo": 15.00,
+        "tipo": "positivo"
+    },
+    {
+        "id": 4,
+        "logo": "img/placeholder.png",
+        "esercente": "Mario",
+        "categoria": "Pagamento",
+        "data": "1967-10-24",
+        "importo": 1200.00,
+        "tipo": "negativo"
+    },
+    {
+        "id": 5,
+        "logo": "img/placeholder.png",
+        "esercente": "Luigi",
+        "categoria": "Pagamento",
+        "data": "1967-10-24",
+        "importo": 1200.00,
+        "tipo": "negativo"
+    },
+    {
+        "id": 6,
+        "logo": "img/placeholder.png",
+        "esercente": "Francesco",
+        "categoria": "Pagamento",
+        "data": "1967-10-24",
+        "importo": 1200.00,
+        "tipo": "negativo"
+    }
+]

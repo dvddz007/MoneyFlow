@@ -1,0 +1,118 @@
+:root {
+    --bg: #111827;
+    --surface: #1F2937; /* elementi sopra lo sfondo */
+    --text: #F3F4F6;
+    --text-secondary: #9CA3AF;
+    --border: #374151;
+    --positive: #4ADE80;
+    --negative: #F87171;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    background-color: var(--bg);
+    color: var(--text);
+    color-scheme: dark; /* imposta input, form e altri input al tema scuro */
+}
+
+#container {
+    width: 100%;
+    min-height: 100dvh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    padding: 40px 20px; /* spazio sopra-sotto sinistra-destra perché sennó il layout si attacca ai bordi del browser. */
+}
+
+#saldo-box {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+#transazioni-box {
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+}
+
+#testo {
+    text-align: left;
+    color: var(--text-secondary);
+}
+
+#transazioni {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 20px;
+}
+
+.transazione {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 15px;
+    background-color: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 15px;
+}
+
+.informazioni {
+    display: flex;
+    flex-direction: column;
+    flex: 1; /* occupa tutta la larghezza tra i due div adiacenti */
+    gap: 30px;
+}
+
+.esercente {
+    font-weight: bold;
+    display: flex;
+    align-items: flex-start;
+    height: 100%;
+}
+
+.foo-info {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-end;
+    gap: 10px;
+}
+
+.categoria {
+    display: flex;
+    align-items: flex-start;
+    font-style: italic;
+}
+
+.data {
+    display: flex;
+    align-items: flex-end;
+    color: var(--text-secondary);
+}
+
+.costo {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    width: 120px;
+    flex-shrink: 0; /* impedisce di restringersi */
+}
+
+.transazione > img {
+    width: 100px;
+    height: 100px;
+}
+
+.positivo {
+    color: var(--positive);
+}
+
+.negativo {
+    color: var(--negative);
+}
