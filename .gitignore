@@ -1,7 +1,40 @@
-# Configurazioni locali dell'editor
+# Dipendenze JavaScript
+node_modules/
+
+# File generati da framework e strumenti Web
+dist/
+build/
+.next/
+.nuxt/
+.output/
+.svelte-kit/
+.vite/
+.angular/
+
+# Cache e test
+.cache/
+coverage/
+
+# File locali e variabili d'ambiente
+.env
+.env.*
+!.env.example
+
+# Log
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# Configurazioni locali di VS Code
 .vscode/
 
-# File temporanei
-*.log
+# File temporanei degli editor
+*.swp
+*.swo
+*~
+
+# File generati dai sistemi operativi
 .DS_Store
 Thumbs.db
+Desktop.ini
